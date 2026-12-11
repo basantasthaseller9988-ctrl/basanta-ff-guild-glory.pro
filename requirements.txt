@@ -1,13 +1,9 @@
 
+aiohttp>=3.10,<4.0
+httpx>=0.27,<1.0
+requests>=2.32,<3.0
+pycryptodome>=3.20
 protobuf==7.35.1
-Flask
-Werkzeug
-gunicorn
-python-dotenv
-SQLAlchemy
-Flask-SQLAlchemy
-Flask-Bcrypt
-PyJWT
-psycopg2-binary
-httpx
-requests
+urllib3>=2.2
+uvloop>=0.21
+python-dotenv>=1.0
